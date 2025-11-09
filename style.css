@@ -1,0 +1,242 @@
+/* 🌸 General */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(180deg, #fdfbfb 0%, #ebedee 100%);
+  margin: 0;
+  color: #333;
+  transition: all 0.5s ease-in-out;
+  overflow-x: hidden;
+}
+
+/* 🌈 Header & Navbar */
+header {
+  background: linear-gradient(90deg, #a5bdfd, #c4e0f9);
+  color: #fff;
+  text-align: center;
+  padding: 20px 0;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  position: relative;
+}
+
+.logo {
+  margin: 0;
+  font-size: 1.8rem;
+  letter-spacing: 1px;
+}
+
+.navbar {
+  background: #d8e3ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+  padding: 10px;
+}
+
+.nav-links a {
+  color: #333;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #5d5fe9;
+}
+
+.menu-toggle {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #333;
+}
+
+/* 📱 Responsive Navbar */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background: #c9d7ff;
+    position: absolute;
+    top: 50px;
+    width: 100%;
+    left: 0;
+    padding: 15px 0;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: block;
+    position: absolute;
+    right: 20px;
+  }
+}
+
+/* 🧾 Sections */
+main {
+  padding: 30px 15px;
+  text-align: center;
+}
+
+section {
+  background: #fff;
+  margin: 20px auto;
+  padding: 25px;
+  max-width: 800px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+section:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+h2 {
+  color: #5d5fe9;
+  border-bottom: 2px solid #a5bdfd;
+  padding-bottom: 5px;
+  display: inline-block;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+}
+
+li {
+  padding: 5px 0;
+}
+
+/* ✨ Animated Gradient Buttons */
+button {
+  background: linear-gradient(135deg, #a5bdfd, #c9e4de, #f7d6e0);
+  background-size: 200% 200%;
+  border: none;
+  color: #333;
+  font-weight: 600;
+  padding: 10px 25px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.4s ease;
+  box-shadow: 0 0 10px rgba(165, 189, 253, 0.3);
+  animation: gradientShift 6s ease infinite;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 18px rgba(165, 189, 253, 0.6);
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* 💼 Project Cards */
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+}
+
+.project-card {
+  background: #f7faff;
+  border: 2px solid #dbe2ff;
+  border-radius: 12px;
+  padding: 15px;
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: scale(1.03);
+  background: #e9eeff;
+  box-shadow: 0 0 15px rgba(165, 189, 253, 0.3);
+}
+
+/* 💌 Contact Section */
+#contact {
+  text-align: center;
+}
+
+.contact-info p {
+  margin: 5px 0;
+  font-size: 1rem;
+}
+
+.contact-info a {
+  color: #5d5fe9;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.contact-info a:hover {
+  text-decoration: underline;
+}
+
+/* 📬 Contact Form */
+form {
+  margin-top: 20px;
+}
+
+form input,
+form textarea {
+  width: 90%;
+  max-width: 500px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin: 8px 0;
+  font-family: inherit;
+  resize: none;
+}
+
+form button {
+  background: linear-gradient(135deg, #a5bdfd, #f7d6e0);
+  box-shadow: 0 0 10px rgba(165, 189, 253, 0.3);
+}
+
+form button:hover {
+  box-shadow: 0 0 18px rgba(165, 189, 253, 0.6);
+}
+
+/* 🌤️ Footer */
+footer {
+  background: linear-gradient(90deg, #a5bdfd, #c4e0f9);
+  color: #fff;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 30px;
+  font-size: 0.9rem;
+}
+
+/* 🌟 Smooth Page Transitions */
+.fade-in {
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+.fade-out {
+  animation: fadeOut 0.3s ease-in-out forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeOut {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
